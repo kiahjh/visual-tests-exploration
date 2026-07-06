@@ -1,7 +1,7 @@
 .vte-button {
   align-items: center;
   border: 0;
-  border-radius: 999px;
+  border-radius: 10px;
   cursor: pointer;
   display: inline-flex;
   font-weight: 700;
@@ -10,13 +10,11 @@
   line-height: 1;
   transition:
     background-color 160ms ease,
-    box-shadow 160ms ease,
-    transform 160ms ease;
+    box-shadow 160ms ease;
 }
 
 .vte-button:hover:not(:disabled) {
   box-shadow: 0 10px 20px rgb(15 23 42 / 14%);
-  transform: translateY(-1px);
 }
 
 .vte-button:focus-visible {
