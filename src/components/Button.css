@@ -1,0 +1,63 @@
+.vte-button {
+  align-items: center;
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+  display: inline-flex;
+  font-weight: 700;
+  justify-content: center;
+  letter-spacing: -0.01em;
+  line-height: 1;
+  transition:
+    background-color 160ms ease,
+    box-shadow 160ms ease,
+    transform 160ms ease;
+}
+
+.vte-button:hover:not(:disabled) {
+  box-shadow: 0 10px 20px rgb(15 23 42 / 14%);
+  transform: translateY(-1px);
+}
+
+.vte-button:focus-visible {
+  outline: 3px solid rgb(59 130 246 / 35%);
+  outline-offset: 3px;
+}
+
+.vte-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.56;
+}
+
+.vte-button--primary {
+  background: #2563eb;
+  color: white;
+}
+
+.vte-button--secondary {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.vte-button--danger {
+  background: #dc2626;
+  color: white;
+}
+
+.vte-button--small {
+  font-size: 0.8125rem;
+  min-height: 2rem;
+  padding: 0 0.875rem;
+}
+
+.vte-button--medium {
+  font-size: 0.9375rem;
+  min-height: 2.5rem;
+  padding: 0 1.125rem;
+}
+
+.vte-button--large {
+  font-size: 1rem;
+  min-height: 3rem;
+  padding: 0 1.375rem;
+}

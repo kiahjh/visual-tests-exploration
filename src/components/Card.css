@@ -1,0 +1,30 @@
+.vte-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 1.25rem;
+  box-shadow: 0 18px 45px rgb(15 23 42 / 10%);
+  display: grid;
+  gap: 1rem;
+  max-width: 22rem;
+  padding: 1.25rem;
+}
+
+.vte-card__content {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.vte-card__title {
+  color: #0f172a;
+  font-size: 1.25rem;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  margin: 0;
+}
+
+.vte-card__body {
+  color: #475569;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  margin: 0;
+}

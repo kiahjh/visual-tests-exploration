@@ -1,0 +1,72 @@
+[
+  {
+    "id": "components-badge--all-tones",
+    "title": "Components/Badge",
+    "name": "All Tones",
+    "path": "screenshots/components-badge--all-tones.png",
+    "iframePath": "/iframe.html?id=components-badge--all-tones&viewMode=story"
+  },
+  {
+    "id": "components-badge--info",
+    "title": "Components/Badge",
+    "name": "Info",
+    "path": "screenshots/components-badge--info.png",
+    "iframePath": "/iframe.html?id=components-badge--info&viewMode=story"
+  },
+  {
+    "id": "components-badge--neutral",
+    "title": "Components/Badge",
+    "name": "Neutral",
+    "path": "screenshots/components-badge--neutral.png",
+    "iframePath": "/iframe.html?id=components-badge--neutral&viewMode=story"
+  },
+  {
+    "id": "components-button--danger",
+    "title": "Components/Button",
+    "name": "Danger",
+    "path": "screenshots/components-button--danger.png",
+    "iframePath": "/iframe.html?id=components-button--danger&viewMode=story"
+  },
+  {
+    "id": "components-button--primary",
+    "title": "Components/Button",
+    "name": "Primary",
+    "path": "screenshots/components-button--primary.png",
+    "iframePath": "/iframe.html?id=components-button--primary&viewMode=story"
+  },
+  {
+    "id": "components-button--secondary",
+    "title": "Components/Button",
+    "name": "Secondary",
+    "path": "screenshots/components-button--secondary.png",
+    "iframePath": "/iframe.html?id=components-button--secondary&viewMode=story"
+  },
+  {
+    "id": "components-button--sizes",
+    "title": "Components/Button",
+    "name": "Sizes",
+    "path": "screenshots/components-button--sizes.png",
+    "iframePath": "/iframe.html?id=components-button--sizes&viewMode=story"
+  },
+  {
+    "id": "components-card--default",
+    "title": "Components/Card",
+    "name": "Default",
+    "path": "screenshots/components-card--default.png",
+    "iframePath": "/iframe.html?id=components-card--default&viewMode=story"
+  },
+  {
+    "id": "components-card--success",
+    "title": "Components/Card",
+    "name": "Success",
+    "path": "screenshots/components-card--success.png",
+    "iframePath": "/iframe.html?id=components-card--success&viewMode=story"
+  },
+  {
+    "id": "components-card--without-cta",
+    "title": "Components/Card",
+    "name": "Without Cta",
+    "path": "screenshots/components-card--without-cta.png",
+    "iframePath": "/iframe.html?id=components-card--without-cta&viewMode=story"
+  }
+]

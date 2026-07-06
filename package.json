@@ -1,0 +1,63 @@
+{
+  "name": "visual-tests-exploration",
+  "version": "0.1.0",
+  "description": "A tiny React + Storybook playground for experimenting with free visual screenshot testing.",
+  "private": true,
+  "type": "module",
+  "main": "./dist/visual-tests-exploration.cjs",
+  "module": "./dist/visual-tests-exploration.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/visual-tests-exploration.js",
+      "require": "./dist/visual-tests-exploration.cjs"
+    },
+    "./styles.css": "./dist/visual-tests-exploration.css"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build",
+    "screenshot-stories": "npm run build-storybook && node scripts/screenshot-stories.mjs",
+    "screenshot-stories:existing": "node scripts/screenshot-stories.mjs",
+    "playwright:install": "playwright install chromium",
+    "typecheck": "tsc --noEmit",
+    "build": "rm -rf dist && vite build && tsc -p tsconfig.build.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kiahjh/visual-tests-exploration.git"
+  },
+  "keywords": [
+    "react",
+    "storybook",
+    "visual-testing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/kiahjh/visual-tests-exploration/issues"
+  },
+  "homepage": "https://github.com/kiahjh/visual-tests-exploration#readme",
+  "peerDependencies": {
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "devDependencies": {
+    "@storybook/addon-docs": "^10.4.6",
+    "@storybook/react-vite": "^10.4.6",
+    "@types/node": "^26.1.0",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.3",
+    "playwright": "^1.61.1",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "storybook": "^10.4.6",
+    "typescript": "^6.0.3",
+    "vite": "^8.1.3"
+  }
+}
